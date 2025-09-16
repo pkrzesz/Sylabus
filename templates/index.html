@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista przedmiotów</title>
+</head>
+<body>
+    <h1>przedmioty</h1>
+    <ul>
+        {% for przedmiot in przedmioty %}
+            <li>Wydział {{ przedmiot.Wydział }} – Kierunek {{ przedmiot.Kierunek }} - Przedmiot {{ przedmiot.Nazwa }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
