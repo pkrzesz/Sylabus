@@ -5,7 +5,7 @@ def get_connection():
         'DRIVER={ODBC Driver 17 for SQL Server};'
         'SERVER=localhost;'
         'DATABASE=Projekt;'
-        'UID=Admin;'
+        'UID=admin;'
         'PWD=admin'
     )
     return conn
